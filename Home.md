@@ -13,9 +13,10 @@ EquityStack provides Python scripts and Jupyter notebooks for:
 
 ## Pages
 
+- **[Impact Evaluation](Impact-Evaluation)** -- DiD, PSM, and RDD implementations with usage examples
+- **[Cleaning Pipeline](Cleaning-Pipeline)** -- Reproducible data cleaning with automatic logging
 - **[Workflow Guide](Workflow-Guide)** -- Which script to use for what
 - **[Methods Reference](Methods-Reference)** -- Quick reference for evaluation methods
-- **[Contributing](Contributing)** -- How to add scripts and notebooks
 
 ## Quick Links
 
